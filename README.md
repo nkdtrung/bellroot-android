@@ -1,7 +1,7 @@
-# Tales of Bellroot
+# Tales of Bellroot · Android
 
-Official Android releases from NKDTrung Studio.
+[Khi nào game báo bản mới?](https://nkdtrung.github.io/bellroot-android/)
 
-[Tải game cho Android](https://github.com/nkdtrung/bellroot-android/releases/latest)
+Từ bản 26.17.26, vào **Cài đặt → Cập nhật** để tải bản mới và tiếp tục tải nếu kết nối gián đoạn. Giữ nguyên game và dữ liệu cũ. Android sẽ yêu cầu xác nhận cài đặt.
 
-Nếu đã cài game, hãy chọn **Cập nhật** khi Android hỏi và giữ nguyên ứng dụng cũ. Sao lưu tiến trình trước khi cài. Từ bản 26.15.26, bạn có thể tải các phiên bản tiếp theo ở **Cài đặt → Cập nhật** ngay trong game.
+Tệp `bellroot.json` là thông báo phát hành có chữ ký số. Các phần APK trong Releases do trò chơi tự ghép và kiểm tra. Để cài lần đầu, sử dụng APK đầy đủ từ NKDTrung Studio.
